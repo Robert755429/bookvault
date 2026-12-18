@@ -1,0 +1,101 @@
+Id,Name,Author,User Rating,Reviews,Price,Year,Genre
+1,Atomic Habits,James Clear,4.8,115000,14.99,2018,Non Fiction
+2,Where the Crawdads Sing,Delia Owens,4.8,98000,11.99,2018,Fiction
+3,The Silent Patient,Alex Michaelides,4.5,78000,12.99,2019,Fiction
+4,Educated,Tara Westover,4.7,65000,13.50,2018,Non Fiction
+5,Becoming,Michelle Obama,4.8,72000,15.99,2018,Non Fiction
+6,Project Hail Mary,Andy Weir,4.8,52000,14.50,2021,Fiction
+7,Sapiens,Yuval Noah Harari,4.7,89000,15.50,2011,Non Fiction
+8,The Midnight Library,Matt Haig,4.6,45000,12.50,2020,Fiction
+9,Thinking Fast and Slow,Daniel Kahneman,4.7,61000,13.99,2011,Non Fiction
+10,The Vanishing Half,Brit Bennett,4.5,34000,12.99,2020,Fiction
+11,Ikigai,Hector Garcia,4.6,38000,11.50,2016,Non Fiction
+12,Normal People,Sally Rooney,4.3,31000,10.99,2018,Fiction
+13,The Psychology of Money,Morgan Housel,4.8,48000,13.99,2020,Non Fiction
+14,Klara and the Sun,Kazuo Ishiguro,4.4,21000,13.50,2021,Fiction
+15,Deep Work,Cal Newport,4.6,39000,14.00,2016,Non Fiction
+16,Dune,Frank Herbert,4.7,95000,16.99,1965,Fiction
+17,The Alchemist,Paulo Coelho,4.6,88000,11.99,1988,Fiction
+18,1984,George Orwell,4.7,92000,9.99,1949,Fiction
+19,To Kill a Mockingbird,Harper Lee,4.8,85000,10.99,1960,Fiction
+20,The Great Gatsby,F. Scott Fitzgerald,4.4,76000,9.50,1925,Fiction
+21,Rich Dad Poor Dad,Robert Kiyosaki,4.6,72000,12.99,1997,Non Fiction
+22,The 7 Habits of Highly Effective People,Stephen Covey,4.6,58000,14.99,1989,Non Fiction
+23,How to Win Friends and Influence People,Dale Carnegie,4.7,64000,11.99,1936,Non Fiction
+24,The Power of Now,Eckhart Tolle,4.6,54000,13.99,1997,Non Fiction
+25,Man's Search for Meaning,Viktor Frankl,4.8,69000,12.50,1946,Non Fiction
+26,The Hobbit,J.R.R. Tolkien,4.8,91000,13.99,1937,Fiction
+27,Harry Potter and the Sorcerer's Stone,J.K. Rowling,4.9,125000,14.99,1997,Fiction
+28,The Hunger Games,Suzanne Collins,4.7,98000,12.99,2008,Fiction
+29,Gone Girl,Gillian Flynn,4.4,71000,11.99,2012,Fiction
+30,The Girl on the Train,Paula Hawkins,4.2,58000,11.50,2015,Fiction
+31,The Da Vinci Code,Dan Brown,4.5,67000,12.99,2003,Fiction
+32,The Road,Cormac McCarthy,4.4,42000,11.99,2006,Fiction
+33,The Kite Runner,Khaled Hosseini,4.7,78000,12.50,2003,Fiction
+34,Life of Pi,Yann Martel,4.5,56000,11.99,2001,Fiction
+35,The Book Thief,Markus Zusak,4.8,74000,12.99,2005,Fiction
+36,A Gentleman in Moscow,Amor Towles,4.7,49000,14.99,2016,Fiction
+37,Circe,Madeline Miller,4.6,43000,13.99,2018,Fiction
+38,The Song of Achilles,Madeline Miller,4.7,51000,13.50,2011,Fiction
+39,Little Fires Everywhere,Celeste Ng,4.5,39000,12.99,2017,Fiction
+40,Big Little Lies,Liane Moriarty,4.4,36000,11.99,2014,Fiction
+41,The Subtle Art of Not Giving a F*ck,Mark Manson,4.5,82000,13.99,2016,Non Fiction
+42,Can't Hurt Me,David Goggins,4.8,76000,14.99,2018,Non Fiction
+43,12 Rules for Life,Jordan Peterson,4.6,58000,15.99,2018,Non Fiction
+44,The Four Agreements,Don Miguel Ruiz,4.7,61000,10.99,1997,Non Fiction
+45,Meditations,Marcus Aurelius,4.7,54000,9.99,180,Non Fiction
+46,The Art of War,Sun Tzu,4.6,49000,8.99,500,Non Fiction
+47,Start With Why,Simon Sinek,4.6,43000,13.50,2009,Non Fiction
+48,Lean In,Sheryl Sandberg,4.4,35000,13.99,2013,Non Fiction
+49,Outliers,Malcolm Gladwell,4.6,52000,13.99,2008,Non Fiction
+50,Blink,Malcolm Gladwell,4.5,41000,12.99,2005,Non Fiction
+51,The Tipping Point,Malcolm Gladwell,4.5,38000,12.50,2000,Non Fiction
+52,Freakonomics,Steven Levitt,4.5,36000,13.99,2005,Non Fiction
+53,The Lean Startup,Eric Ries,4.5,47000,15.99,2011,Non Fiction
+54,Zero to One,Peter Thiel,4.6,44000,14.99,2014,Non Fiction
+55,Good to Great,Jim Collins,4.6,39000,15.50,2001,Non Fiction
+56,Think and Grow Rich,Napoleon Hill,4.7,58000,11.99,1937,Non Fiction
+57,The Millionaire Next Door,Thomas Stanley,4.6,33000,12.99,1996,Non Fiction
+58,A Brief History of Time,Stephen Hawking,4.5,46000,14.99,1988,Non Fiction
+59,The Selfish Gene,Richard Dawkins,4.6,34000,13.99,1976,Non Fiction
+60,Guns Germs and Steel,Jared Diamond,4.6,38000,15.99,1997,Non Fiction
+61,The Immortal Life of Henrietta Lacks,Rebecca Skloot,4.6,31000,13.50,2010,Non Fiction
+62,Unbroken,Laura Hillenbrand,4.8,42000,14.99,2010,Non Fiction
+63,Steve Jobs,Walter Isaacson,4.6,55000,16.99,2011,Non Fiction
+64,Elon Musk,Walter Isaacson,4.5,36000,17.99,2023,Non Fiction
+65,The Wright Brothers,David McCullough,4.6,24000,14.50,2015,Non Fiction
+66,The Girl with the Dragon Tattoo,Stieg Larsson,4.5,68000,12.99,2005,Fiction
+67,The Fault in Our Stars,John Green,4.6,72000,11.99,2012,Fiction
+68,Looking for Alaska,John Green,4.5,41000,11.50,2005,Fiction
+69,The Perks of Being a Wallflower,Stephen Chbosky,4.6,48000,11.99,1999,Fiction
+70,Me Before You,Jojo Moyes,4.6,54000,11.99,2012,Fiction
+71,The Lovely Bones,Alice Sebold,4.4,39000,11.50,2002,Fiction
+72,Water for Elephants,Sara Gruen,4.5,43000,11.99,2006,Fiction
+73,The Help,Kathryn Stockett,4.7,69000,12.99,2009,Fiction
+74,The Time Traveler's Wife,Audrey Niffenegger,4.4,36000,12.50,2003,Fiction
+75,One Day,David Nicholls,4.3,28000,11.99,2009,Fiction
+76,Eleanor Oliphant Is Completely Fine,Gail Honeyman,4.5,37000,12.99,2017,Fiction
+77,An American Marriage,Tayari Jones,4.4,26000,12.99,2018,Fiction
+78,The Testaments,Margaret Atwood,4.5,33000,14.99,2019,Fiction
+79,The Handmaid's Tale,Margaret Atwood,4.6,58000,12.99,1985,Fiction
+80,Brave New World,Aldous Huxley,4.5,61000,10.99,1932,Fiction
+81,Fahrenheit 451,Ray Bradbury,4.6,57000,10.50,1953,Fiction
+82,Lord of the Flies,William Golding,4.4,48000,9.99,1954,Fiction
+83,Animal Farm,George Orwell,4.7,73000,8.99,1945,Fiction
+84,Pride and Prejudice,Jane Austen,4.6,69000,9.99,1813,Fiction
+85,Jane Eyre,Charlotte Bronte,4.5,41000,10.99,1847,Fiction
+86,Wuthering Heights,Emily Bronte,4.3,35000,10.50,1847,Fiction
+87,Moby Dick,Herman Melville,4.2,33000,11.99,1851,Fiction
+88,Crime and Punishment,Fyodor Dostoevsky,4.6,47000,12.99,1866,Fiction
+89,The Brothers Karamazov,Fyodor Dostoevsky,4.7,38000,14.99,1880,Fiction
+90,War and Peace,Leo Tolstoy,4.6,42000,16.99,1869,Fiction
+91,Anna Karenina,Leo Tolstoy,4.5,39000,14.99,1878,Fiction
+92,The Count of Monte Cristo,Alexandre Dumas,4.7,51000,13.99,1844,Fiction
+93,Les Miserables,Victor Hugo,4.7,44000,15.99,1862,Fiction
+94,The Picture of Dorian Gray,Oscar Wilde,4.5,48000,9.99,1890,Fiction
+95,The Odyssey,Homer,4.6,46000,11.99,800,Fiction
+96,The Iliad,Homer,4.5,38000,11.99,800,Fiction
+97,The Divine Comedy,Dante Alighieri,4.7,31000,13.99,1320,Fiction
+98,Don Quixote,Miguel de Cervantes,4.4,33000,12.99,1605,Fiction
+99,The Catcher in the Rye,J.D. Salinger,4.4,59000,10.99,1951,Fiction
+100,The Catcher in the Rye Deluxe,J.D. Salinger,4.4,12000,12.99,1951,Fiction

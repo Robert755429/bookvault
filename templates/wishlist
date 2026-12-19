@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<h1>❤️ Il tuo armadietto</h1><p class="muted">{{ books|length }} libri salvati • Totale: <b>{{ total }} €</b></p>
+{% if books %}<div class="grid">{% for b in books %}<article class="card"><h3><a href="/book/{{ b.Id }}">{{ b.Name }}</a></h3><p class="author">{{ b.Author }}</p><div class="rating">⭐ {{ b.User Rating }}</div><div class="price">{{ "%.2f"|format(b.Price) }} €</div><div class="actions"><a class="btn-amazon" href="{{ b.amazon_link }}" target="_blank">Amazon ↗</a><form method="POST" action="/wishlist/toggle/{{ b.Id }}"><button class="btn-heart active" type="submit">❌</button></form></div></article>{% endfor %}</div>
+{% else %}<div class="empty">Ancora vuoto. Vai nel catalogo e tocca 🤍<br><br><a href="/" class="btn-primary">Sfoglia catalogo</a></div>{% endif %}{% endblock %}

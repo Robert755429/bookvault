@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<a href="/" class="back">← Torna al catalogo</a>
+<div class="detail"><div><div class="badge">{{ b.Genre }} • {{ b.Year }}</div><h1>{{ b.Name }}</h1><p class="author big">{{ b.Author }}</p>
+<div class="rating big">⭐ {{ b.User Rating }} / 5 <span>({{ "{:,}".format(b.Reviews) }} recensioni)</span></div><div class="price big">{{ "%.2f"|format(b.Price) }} €</div>
+<div class="actions"><a class="btn-amazon big" href="{{ b.amazon_link }}" target="_blank">Compra su Amazon ↗</a>
+<form method="POST" action="/wishlist/toggle/{{ b.Id }}"><button class="btn-heart big {% if in_wishlist %}active{% endif %}" type="submit">{% if in_wishlist %}❤️ Salvato{% else %}🤍 Salva in wishlist{% endif %}</button></form></div></div>
+<div class="panel"><h3>Perché è un bestseller?</h3><p>Con <b>{{ "{:,}".format(b.Reviews) }}</b> recensioni e rating <b>{{ b.User Rating }}/5</b>, è tra i più apprezzati in <b>{{ b.Genre }}</b>.</p></div></div>
+<h2>Potrebbe piacerti anche</h2><div class="grid">{% for s in similar %}<article class="card"><h3><a href="/book/{{ s.Id }}">{{ s.Name }}</a></h3><p class="author">{{ s.Author }}</p><div class="rating">⭐ {{ s.User Rating }}</div><div class="price">{{ "%.2f"|format(s.Price) }} €</div><a class="btn-amazon" href="{{ s.amazon_link }}" target="_blank">Amazon ↗</a></article>{% endfor %}</div>
+{% endblock %}

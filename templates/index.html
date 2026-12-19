@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div class="hero-badge">🏆 ANALISI AMAZON 2026</div><h1>I libri più venduti su <span>Amazon</span>,<br>analizzati con Python.</h1>
+<p>{{ total }} bestseller reali. Salva i preferiti nel tuo armadietto e comprali in 1 click.</p>
+<form class="search-bar" method="GET"><input type="text" name="q" placeholder="🔍 Cerca titolo o autore..." value="{{ search }}">
+<select name="genre"><option value="">Tutti i generi</option>{% for g in genres %}<option value="{{ g }}" {% if g==genre %}selected{% endif %}>{{ g }}</option>{% endfor %}</select>
+<select name="year"><option value="">Tutti gli anni</option>{% for y in years %}<option value="{{ y }}" {% if year|string==y|string %}selected{% endif %}>{{ y }}</option>{% endfor %}</select>
+<select name="sort"><option value="reviews" {% if sort=='reviews' %}selected{% endif %}>Più recensiti</option><option value="rating" {% if sort=='rating' %}selected{% endif %}>Miglior rating</option><option value="price_low" {% if sort=='price_low' %}selected{% endif %}>Prezzo ↑</option><option value="price_high" {% if sort=='price_high' %}selected{% endif %}>Prezzo ↓</option><option value="year" {% if sort=='year' %}selected{% endif %}>Più recenti</option></select>
+<button type="submit">Cerca</button></form></section>
+<div class="results">Mostrando <b>{{ books|length }}</b> libri</div>
+<div class="grid">{% for b in books %}<article class="card"><div class="badge">{{ b.Genre }} • {{ b.Year }}</div>
+<h3><a href="/book/{{ b.Id }}">{{ b.Name }}</a></h3><p class="author">{{ b.Author }}</p>
+<div class="rating">⭐ {{ b.User Rating }} <span>({{ "{:,}".format(b.Reviews) }} recensioni)</span></div><div class="price">{{ "%.2f"|format(b.Price) }} €</div>
+<div class="actions"><a class="btn-amazon" href="{{ b.amazon_link }}" target="_blank">Vedi su Amazon ↗</a>
+<form method="POST" action="/wishlist/toggle/{{ b.Id }}"><button class="btn-heart {% if b.Id in wishlist_ids %}active{% endif %}" type="submit">{% if b.Id in wishlist_ids %}❤️{% else %}🤍{% endif %}</button></form></div></article>
+{% else %}<p>Nessun libro trovato.</p>{% endfor %}</div>{% endblock %}

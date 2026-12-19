@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<div class="auth-box"><h2>Accedi</h2><p>Bentornato in BookVault</p>
+<form method="POST"><label>Email</label><input type="email" name="email" required>
+<label>Password</label><input type="password" name="password" required>
+<button class="btn-primary full" type="submit">Login</button></form>
+<p class="muted">Non hai un account? <a href="/signup">Registrati</a></p></div>{% endblock %}

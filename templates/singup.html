@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}
+<div class="auth-box"><h2>Crea il tuo account</h2><p>Per salvare la tua wishlist personale</p>
+<form method="POST"><label>Username</label><input type="text" name="username" required>
+<label>Email</label><input type="email" name="email" required>
+<label>Password (min 6 caratteri)</label><input type="password" name="password" required>
+<button class="btn-primary full" type="submit">Crea account</button></form>
+<p class="muted">Hai già un account? <a href="/login">Accedi</a></p></div>{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<h1>📊 Analisi Bestsellers con Pandas</h1>
+<div class="stats"><div class="stat"><b>{{ total }}</b><span>Libri</span></div><div class="stat"><b>{{ avg_price }} €</b><span>Prezzo medio</span></div><div class="stat"><b>{{ avg_rating }}/5</b><span>Rating medio</span></div><div class="stat"><b>{{ "{:,}".format(total_reviews) }}</b><span>Recensioni totali</span></div></div>
+<div class="two-col"><div class="panel"><h3>Per genere</h3>{% for k,v in genre_counts.items() %}<div class="bar-row"><span>{{ k }}</span><div class="bar"><i style="width:{{ (v/total*100)|int }}%"></i></div><b>{{ v }}</b></div>{% endfor %}<p class="muted">Fiction media: {{ fiction_avg }} € | Non Fiction media: {{ nonfiction_avg }} €</p></div>
+<div class="panel"><h3>Top Autori</h3>{% for k,v in top_authors.items() %}<div class="bar-row"><span>{{ k }}</span><b>{{ v }} libri</b></div>{% endfor %}</div></div>
+<h2>🏆 Top Rating</h2><div class="list">{% for b in top_rated %}<div class="list-item"><b>{{ b.Name }}</b><span>{{ b.Author }} • ⭐ {{ b.User Rating }}</span><a href="{{ b.amazon_link }}" target="_blank">Amazon ↗</a></div>{% endfor %}</div>
+<h2>🔥 Più recensiti</h2><div class="list">{% for b in most_reviewed %}<div class="list-item"><b>{{ b.Name }}</b><span>{{ "{:,}".format(b.Reviews) }} recensioni</span><a href="{{ b.amazon_link }}" target="_blank">Amazon ↗</a></div>{% endfor %}</div>
+<h2>💰 Più economici</h2><div class="list">{% for b in cheapest %}<div class="list-item"><b>{{ b.Name }}</b><span>{{ "%.2f"|format(b.Price) }} €</span><a href="{{ b.amazon_link }}" target="_blank">Amazon ↗</a></div>{% endfor %}</div>
+{% endblock %}

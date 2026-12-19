@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<div class="auth-box"><h2>👤 {{ session.get('username') }}</h2><p>{{ session.get('email') }}</p>
+<div class="stats"><div class="stat"><b>{{ wishlist_count }}</b><span>Libri salvati</span></div></div>
+<a href="/wishlist" class="btn-primary full" style="display:block;text-align:center">Vai alla mia Wishlist ❤️</a><a href="/logout" class="btn-outline full" style="display:block;text-align:center;margin-top:10px">Logout</a></div>{% endblock %}

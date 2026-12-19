@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookVault - Amazon Bestsellers</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet"></head>
+<body><header class="navbar"><a href="/" class="logo">📚 Book<span>Vault</span></a>
+<nav><a href="/">Catalogo</a><a href="/analysis">📊 Analisi</a>
+{% if session.get('user_id') %}<a href="/wishlist">❤️ Wishlist</a><a href="/profile">👤 {{ session.get('username') }}</a><a href="/logout" class="btn-outline">Logout</a>
+{% else %}<a href="/login" class="btn-outline">Login</a><a href="/signup" class="btn-primary">Registrati gratis</a>{% endif %}</nav></header>
+<main class="container">{% with m=get_flashed_messages(with_categories=true) %}{% for cat,msg in m %}<div class="alert {{cat}}">{{msg}}</div>{% endfor %}{% endwith %}
+{% block content %}{% endblock %}</main>
+<footer class="legal-footer"><div class="footer-links"><a href="/terms">Termini di Uso</a> • <a href="/privacy">Privacy Policy</a> • <a href="/cookies">Cookie Policy</a> • <a href="/faq">FAQ</a> • <a href="/contact">Contatti</a></div>
+<p>© 2026 BookVault by 𝖤𝖕𝖈𝖑𝖎𝖘𝖊//ᵒʳᶦᵍᶦⁿᵃˡ - Tutti i diritti riservati. Vietata la copia senza autorizzazione.</p>
+<p>Contatto ufficiale: <a href="https://wa.me/639758278425" target="_blank">WhatsApp +63 975 827 8425</a></p>
+<p class="small">BookVault non è affiliato ad Amazon.com, Inc.</p></footer></body></html>
